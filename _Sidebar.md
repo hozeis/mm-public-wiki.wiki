@@ -1,4 +1,4 @@
-**[Inicio](https://github.com/hozeis/moveis-master/wiki)**  
+**[Inicio](https://github.com/hozeis/mm-public-wiki/wiki)**  
 **[Documentação](https://github.com/hozeis/moveis-master/wiki/Documentação)**  
 **Inovações**  
 &nbsp;&nbsp;&nbsp;&nbsp;**[Mudanças - APP](https://github.com/hozeis/moveis-master/wiki/Mudanças-APP)**  
